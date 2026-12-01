@@ -1,11 +1,11 @@
+# Hi, I'm Juan 👋
+
 <div align="center">
 
 <a href="https://open.spotify.com/user/22rf7l7l6gjvybm4x2udv3kqy">
   <img src="https://spotify-recently-played-readme.vercel.app/api?user=22rf7l7l6gjvybm4x2udv3kqy&count=2" alt="Spotify recently played" />
 </a>
 <img src="https://media1.tenor.com/m/wrqX4708EwMAAAAd/ds1-dark-souls.gif" height="150" alt="Dark Souls" />
-
-# Hi, I'm Juan 👋
 
 ### Full-Stack Software Engineer · .NET · Java Spring Boot · Angular & React · Azure
 
@@ -14,18 +14,15 @@
 <img src="https://img.shields.io/badge/Experience-2%2B%20Years-0f172a?style=for-the-badge&logo=clockify&logoColor=white" alt="Experience" />
 <img src="https://img.shields.io/badge/Open%20to-Remote%20%2F%20Hybrid-16a34a?style=for-the-badge&logo=handshake&logoColor=white" alt="Open to work" />
 
-<img src="https://komarev.com/ghpvc/?username=xjapn03&style=for-the-badge&color=3b82f6" alt="Profile views" />
-
 </div>
 
 ---
 
 I build reliable software end to end: enterprise APIs and portals with **.NET 10 / ASP.NET Core / Blazor** and **Azure** identity, and **Java 21 / Spring Boot** services with **Angular** and **React** front ends. I care about delivery quality — CI/CD, automated tests, security scanning — and I build applied-AI systems with **RAG/LLM**, **pgvector**, **Ollama** and **MCP**.
 
-- 🔭 Currently: Full-Stack .NET Developer at **Previsora S.A.** — enterprise APIs, Blazor portal, Entra ID/Microsoft Graph.
-- 🚀 Building: **Kamerinos**, **MotionParts** and **TEMK ChatBot** at **TEMK Software Solutions**.
-- 🧠 Exploring: applied AI, agent orchestration and developer tooling.
-- 🐧 Daily driver: **Fedora 44**, with **Podman** and **Docker**.
+- Currently: Full-Stack .NET Developer at **Previsora S.A.** — enterprise APIs, Blazor portal, Entra ID/Microsoft Graph.
+- Building: **Kamerinos**, **MotionParts** and **TEMK Agent/ChatBot** at **TEMK Software Solutions**.
+- Exploring: applied AI, agent orchestration and developer tooling.
 
 ---
 

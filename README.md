@@ -1,87 +1,36 @@
-<h3 align="center">Hey, I'm Juan</h3>
+<div align="center">
 
-###
+# Juan Esteban Peraza Pinzón
 
-<br clear="both">
+**Full-Stack Software Engineer — .NET 10 · Java Spring Boot · Angular & React · Azure · Applied AI**
 
+Bogotá, Colombia · [juanperaza.dev](https://juanperaza.dev) · [LinkedIn](https://www.linkedin.com/in/juan-peraza-dev) · [Email](mailto:juan.perazap03@gmail.com)
 
-<p align="center">
-  <a href="https://open.spotify.com/user/22rf7l7l6gjvybm4x2udv3kqy">
-    <img 
-      src="https://spotify-recently-played-readme.vercel.app/api?user=22rf7l7l6gjvybm4x2udv3kqy&count=2" 
-      alt="Spotify recently played"
-    />
-  </a>
-  <img 
-    src="https://media1.tenor.com/m/wrqX4708EwMAAAAd/ds1-dark-souls.gif" 
-    height="160" 
-    style="margin-left: 10px;"
-  />
-</p>
-
-<br clear="both">
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="40" alt="angularjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/vuedotjs/4FC08D" height="40" alt="vuejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="40" alt="laravel logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/wordpress/21759B" height="40" alt="wordpress logo"  />
-  <img width="12" />
 </div>
 
+---
 
-<div align="center">
-  <a href="mailto:juanesmako3707@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo" />
-  </a>
-  <p align="center">
-  <a href="https://www.linkedin.com/in/juan-e-peraza-663188424/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Profile-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn">
-  </a>
-</p>
-  <a href="https://www.instagram.com/xjapn_03/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo" />
-  </a>
-  <a href="https://gitlab.com/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=GitLab&logo=gitlab&label=&color=FC6D26&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gitlab logo" />
-  </a>
-  <a href="https://discordapp.com/users/open_fire117" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo" />
-  </a>
-</div>
+I build and ship enterprise software end to end: ASP.NET Core (.NET 10) APIs and Blazor portals with Azure identity (Entra ID, Microsoft Graph), and Java 21 / Spring Boot services with Angular and React front ends. I care about delivery quality — CI/CD, automated tests, security scanning — and I build applied-AI systems (RAG/LLM, pgvector, Ollama, MCP, agents).
 
-###
+### Currently
+- Full-Stack .NET Developer @ **Previsora S.A.** — enterprise APIs, Blazor portal, Entra ID/Graph.
+- Building **Kamerinos** (bookings + e-commerce) and **MotionParts** (Java/Angular e-commerce) at **TEMK Software Solutions**.
 
-<br clear="both">
+### Stack
+`C#` · `.NET 10` · `ASP.NET Core` · `Blazor` · `EF Core` · `SQL Server` · `Java 21` · `Spring Boot` · `Spring AI` · `Angular` · `React` · `TypeScript` · `Azure` · `AWS` · `Docker` · `Linux` · `PostgreSQL` · `MongoDB` · `Redis` · `GitHub Actions` · `xUnit` · `Vitest` · `Playwright`
 
-<div align="center">
-  <p align="center">
-    <img src="https://fontmeme.com/permalink/250509/9adb64124ac063f413f64ec5949e18eb.png" alt="tagcito" width="200"/>
-  </p>
-</div> 
+### Selected work
+| Project | What | Stack |
+|---|---|---|
+| [PruebaTecnica-S-TTECNOLOGY](https://github.com/xjapn03/PruebaTecnica-S-TTECNOLOGY) | .NET 10 CRUD API, 125 tests, CI with SonarCloud/CodeQL/Gitleaks | .NET 10, EF Core, SQL Server, Docker |
+| [uno-capstone-backend](https://github.com/xjapn03/uno-capstone-backend) | UNO game backend, 622 tests / 45 suites, >80% coverage | Node.js, Express, Sequelize, PostgreSQL, Socket.IO |
+| [uno-capstone-frontend](https://github.com/xjapn03/uno-capstone-frontend) | React front end with Playwright E2E (31 flows) | React 19, Vite, TypeScript |
+| [redes2-capstone-backend](https://github.com/xjapn03/redes2-capstone-backend) | Realtime Tic-Tac-Toe with TLS proxy and monitoring | Node.js, Socket.IO, Prisma, PostgreSQL |
+| [sqa-testing-framework](https://github.com/xjapn03/sqa-testing-framework) | API test framework with tagged suites + reporters | Vitest, CI/CT |
+| [temk-chatbot-showcase](https://github.com/TEMK-SOFTWARE-SOLUTIONS/temk-chatbot-showcase) | Multi-tenant AI agents + RAG | Java 21, Spring Boot 4, Spring AI, pgvector |
 
+### Live products
+- [Kamerinos](https://kamerinos.sandrapinzonsaludybelleza.com.co/) · [Car Electricos la 64](https://carelectricosla64.com.co/) · [Portfolio](https://juanperaza.dev)
 
-###
+### Let's connect
+Open to remote LATAM/US and hybrid roles in Bogotá. [LinkedIn](https://www.linkedin.com/in/juan-peraza-dev) · [juan.perazap03@gmail.com](mailto:juan.perazap03@gmail.com)

@@ -1,6 +1,5 @@
-# Hi, I'm Juan 👋
-
 <div align="center">
+# Hi, I'm Juan 👋
 
 <a href="https://open.spotify.com/user/22rf7l7l6gjvybm4x2udv3kqy">
   <img src="https://spotify-recently-played-readme.vercel.app/api?user=22rf7l7l6gjvybm4x2udv3kqy&count=2" alt="Spotify recently played" />

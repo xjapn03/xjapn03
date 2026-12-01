@@ -1,8 +1,7 @@
 <div align="center">
-# Hey, I'm Juan
-</div>
 
-<div align="center">
+# Hey, I'm Juan
+
 
 <a href="https://open.spotify.com/user/22rf7l7l6gjvybm4x2udv3kqy">
   <img src="https://spotify-recently-played-readme.vercel.app/api?user=22rf7l7l6gjvybm4x2udv3kqy&count=2" alt="Spotify recently played" />
@@ -16,19 +15,23 @@
 <img src="https://img.shields.io/badge/Experience-2%2B%20Years-0f172a?style=for-the-badge&logo=clockify&logoColor=white" alt="Experience" />
 <img src="https://img.shields.io/badge/Open%20to-Remote%20%2F%20Hybrid-16a34a?style=for-the-badge&logo=handshake&logoColor=white" alt="Open to work" />
 
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=xjapn03&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</div>
+
+
 </div>
 
 ---
 
 I build reliable software end to end: enterprise APIs and portals with **.NET 10 / ASP.NET Core / Blazor** and **Azure** identity, and **Java 21 / Spring Boot** services with **Angular** and **React** front ends. I care about delivery quality — CI/CD, automated tests, security scanning — and I build applied-AI systems with **RAG/LLM**, **pgvector**, **Ollama** and **MCP**.
 
-- Currently: Full-Stack .NET Developer at **Previsora S.A.** — enterprise APIs, Blazor portal, Entra ID/Microsoft Graph.
 - Building: **Kamerinos**, **MotionParts** and **TEMK Agent/ChatBot** at **TEMK Software Solutions**.
 - Exploring: applied AI, agent orchestration and developer tooling.
 
 ---
-
-## Tech stack
+<div align="center">
 
 ### Languages & frontend
 <p>
@@ -104,26 +107,6 @@ I build reliable software end to end: enterprise APIs and portals with **.NET 10
 <img src="https://img.shields.io/badge/Gitleaks-FF0000?style=flat&logo=git&logoColor=white" alt="Gitleaks" />
 </p>
 
----
-
-## GitHub stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=xjapn03&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xjapn03&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Top languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=xjapn03&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=xjapn03&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="Trophies" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=xjapn03&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
-</div>
 
 ---
 
@@ -131,11 +114,9 @@ I build reliable software end to end: enterprise APIs and portals with **.NET 10
 
 <a href="https://juanperaza.dev"><img src="https://img.shields.io/badge/Portfolio-juanperaza.dev-111827?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/juan-peraza-dev/"><img src="https://img.shields.io/badge/LinkedIn-Juan%20Peraza-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/xjapn03"><img src="https://img.shields.io/badge/GitHub-xjapn03-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="mailto:juan.perazap03@gmail.com"><img src="https://img.shields.io/badge/Email-juan.perazap03@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://www.instagram.com/xjapn_03/"><img src="https://img.shields.io/badge/Instagram-xjapn__03-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://gitlab.com/Juan.Peraza03"><img src="https://img.shields.io/badge/GitLab-Juan.Peraza03-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" /></a>
 <a href="https://discordapp.com/users/open_fire117"><img src="https://img.shields.io/badge/Discord-open__fire117-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+
 
 <div align="center">
 

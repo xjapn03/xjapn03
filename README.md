@@ -1,5 +1,8 @@
 <div align="center">
-# Hi, I'm Juan 👋
+# Hey, I'm Juan
+</div>
+
+<div align="center">
 
 <a href="https://open.spotify.com/user/22rf7l7l6gjvybm4x2udv3kqy">
   <img src="https://spotify-recently-played-readme.vercel.app/api?user=22rf7l7l6gjvybm4x2udv3kqy&count=2" alt="Spotify recently played" />
@@ -136,6 +139,6 @@ I build reliable software end to end: enterprise APIs and portals with **.NET 10
 
 <div align="center">
 
-> Building reliable systems, one commit at a time. 🚀
+> Building reliable systems, one commit at a time.
 
 </div>

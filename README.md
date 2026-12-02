@@ -107,6 +107,10 @@ I build reliable software end to end: enterprise APIs and portals with **.NET 10
 <img src="https://img.shields.io/badge/Gitleaks-FF0000?style=flat&logo=git&logoColor=white" alt="Gitleaks" />
 </p>
 
+## Featured projects
+
+- **MotionParts — Auto-parts e-commerce** · Java 21 · Spring Boot · Angular 22 · MongoDB · PayPal / Wompi / Mercado Pago. [Live ↗](https://carelectricosla64.com.co/) · [Staging ↗](https://pruebas.carelectricosla64.com.co/)
+- **TEMK ChatBot — Multi-tenant AI agent** · Java 21 · Spring Boot 4 · Spring AI · pgvector · RAG / tool-calling. [Showcase ↗](https://github.com/TEMK-SOFTWARE-SOLUTIONS/temk-chatbot-showcase)
 
 ---
 
